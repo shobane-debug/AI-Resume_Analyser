@@ -1,0 +1,39 @@
+{
+    "candidate_name": "Karthik Raj",
+    "skills": [
+        {
+            "skill": "AWS",
+            "evidence": "Managed cloud infrastructure and deployments."
+        },
+        {
+            "skill": "Azure",
+            "evidence": "Managed cloud infrastructure and deployments."
+        },
+        {
+            "skill": "Linux",
+            "evidence": "Managed cloud infrastructure and deployments."
+        },
+        {
+            "skill": "Docker",
+            "evidence": "Managed cloud infrastructure and deployments."
+        },
+        {
+            "skill": "Kubernetes",
+            "evidence": "Managed cloud infrastructure and deployments."
+        },
+        {
+            "skill": "Python",
+            "evidence": "Managed cloud infrastructure and deployments."
+        }
+    ],
+    "years_of_experience": 3,
+    "education": [
+        "B.E Information Technology - 2021"
+    ],
+    "strengths": [
+        "Teamwork",
+        "adaptability",
+        "troubleshooting"
+    ],
+    "gaps": []
+}

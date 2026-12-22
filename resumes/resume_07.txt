@@ -1,0 +1,23 @@
+CANDIDATE NAME: Rahul Verma
+
+PROFESSIONAL SUMMARY:
+Fresher interested in Machine Learning and Artificial Intelligence.
+
+SKILLS:
+Python, Machine Learning, NumPy, Pandas, Scikit-learn.
+
+EXPERIENCE:
+No professional experience.
+
+PROJECTS:
+Student Performance Prediction using Machine Learning.
+
+EDUCATION:
+B.Tech Computer Science - 2025
+ABC Engineering College.
+
+STRENGTHS:
+Quick learning, problem solving, creativity.
+
+CAREER OBJECTIVE:
+To start a career as a Machine Learning Engineer.

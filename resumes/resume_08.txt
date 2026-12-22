@@ -1,0 +1,22 @@
+CANDIDATE NAME: Sneha Reddy
+
+PROFESSIONAL SUMMARY:
+Frontend Developer with 1 year of experience.
+
+SKILLS:
+HTML, CSS, JavaScript, React, Git, Bootstrap.
+
+EXPERIENCE:
+Frontend Developer at WebTech Company.
+Duration: 1 year.
+Developed responsive web pages and user interfaces.
+
+EDUCATION:
+B.Sc Computer Science - 2023
+ABC University.
+
+STRENGTHS:
+Creativity, communication, collaboration.
+
+CAREER OBJECTIVE:
+To grow as a professional frontend developer.

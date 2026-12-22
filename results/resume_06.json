@@ -1,0 +1,39 @@
+{
+    "candidate_name": "Priya Sharma",
+    "skills": [
+        {
+            "skill": "Python",
+            "evidence": "Created dashboards and analyzed business datasets."
+        },
+        {
+            "skill": "SQL",
+            "evidence": "Created dashboards and analyzed business datasets."
+        },
+        {
+            "skill": "Power BI",
+            "evidence": "Created dashboards and analyzed business datasets."
+        },
+        {
+            "skill": "Excel",
+            "evidence": "Created dashboards and analyzed business datasets."
+        },
+        {
+            "skill": "Tableau",
+            "evidence": "Created dashboards and analyzed business datasets."
+        },
+        {
+            "skill": "Statistics",
+            "evidence": "Created dashboards and analyzed business datasets."
+        }
+    ],
+    "years_of_experience": 3,
+    "education": [
+        "B.Sc Mathematics - 2021 XYZ University"
+    ],
+    "strengths": [
+        "Analytical thinking",
+        "teamwork",
+        "attention to detail"
+    ],
+    "gaps": []
+}

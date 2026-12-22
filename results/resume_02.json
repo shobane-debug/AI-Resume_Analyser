@@ -1,0 +1,43 @@
+{
+    "candidate_name": "Meena Devi",
+    "skills": [
+        {
+            "skill": "Python",
+            "evidence": "Not specified"
+        },
+        {
+            "skill": "Machine Learning",
+            "evidence": "Not specified"
+        },
+        {
+            "skill": "Pandas",
+            "evidence": "Not specified"
+        },
+        {
+            "skill": "NumPy",
+            "evidence": "Not specified"
+        },
+        {
+            "skill": "Scikit-learn",
+            "evidence": "Not specified"
+        },
+        {
+            "skill": "SQL",
+            "evidence": "Not specified"
+        },
+        {
+            "skill": "TensorFlow",
+            "evidence": "Not specified"
+        }
+    ],
+    "years_of_experience": null,
+    "education": [
+        "M.Sc Data Science - 2022"
+    ],
+    "strengths": [
+        "Analytical thinking",
+        "research",
+        "communication"
+    ],
+    "gaps": []
+}

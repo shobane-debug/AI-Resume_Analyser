@@ -1,0 +1,22 @@
+CANDIDATE NAME: Priya Sharma
+
+PROFESSIONAL SUMMARY:
+Data Analyst with 3 years of experience in data analysis.
+
+SKILLS:
+Python, SQL, Power BI, Excel, Tableau, Statistics.
+
+EXPERIENCE:
+Data Analyst at XYZ Solutions.
+Duration: 3 years.
+Created dashboards and analyzed business datasets.
+
+EDUCATION:
+B.Sc Mathematics - 2021
+XYZ University.
+
+STRENGTHS:
+Analytical thinking, teamwork, attention to detail.
+
+CAREER OBJECTIVE:
+Seeking a challenging Data Analyst position.

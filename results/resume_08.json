@@ -1,0 +1,39 @@
+{
+    "candidate_name": "Sneha Reddy",
+    "skills": [
+        {
+            "skill": "HTML",
+            "evidence": "Developed responsive web pages and user interfaces."
+        },
+        {
+            "skill": "CSS",
+            "evidence": "Developed responsive web pages and user interfaces."
+        },
+        {
+            "skill": "JavaScript",
+            "evidence": "Developed responsive web pages and user interfaces."
+        },
+        {
+            "skill": "React",
+            "evidence": "Developed responsive web pages and user interfaces."
+        },
+        {
+            "skill": "Git",
+            "evidence": "Developed responsive web pages and user interfaces."
+        },
+        {
+            "skill": "Bootstrap",
+            "evidence": "Developed responsive web pages and user interfaces."
+        }
+    ],
+    "years_of_experience": 1,
+    "education": [
+        "B.Sc Computer Science - 2023 ABC University."
+    ],
+    "strengths": [
+        "Creativity",
+        "communication",
+        "collaboration"
+    ],
+    "gaps": []
+}

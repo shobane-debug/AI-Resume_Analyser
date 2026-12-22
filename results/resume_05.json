@@ -1,0 +1,45 @@
+{
+    "candidate_name": "Arun Kumar",
+    "skills": [
+        {
+            "skill": "Python",
+            "evidence": "Developed web applications using Django and Python."
+        },
+        {
+            "skill": "Django",
+            "evidence": "Developed web applications using Django and Python."
+        },
+        {
+            "skill": "SQL",
+            "evidence": "Developed web applications using Django and Python."
+        },
+        {
+            "skill": "HTML",
+            "evidence": "Developed web applications using Django and Python."
+        },
+        {
+            "skill": "CSS",
+            "evidence": "Developed web applications using Django and Python."
+        },
+        {
+            "skill": "JavaScript",
+            "evidence": "Developed web applications using Django and Python."
+        },
+        {
+            "skill": "REST API",
+            "evidence": "Developed web applications using Django and Python."
+        }
+    ],
+    "years_of_experience": 2,
+    "education": [
+        "BCA - Computer Applications",
+        "ABC College",
+        "2022"
+    ],
+    "strengths": [
+        "Problem solving",
+        "teamwork",
+        "communication"
+    ],
+    "gaps": []
+}

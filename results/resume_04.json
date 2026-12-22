@@ -1,0 +1,39 @@
+{
+    "candidate_name": "Divya Patel",
+    "skills": [
+        {
+            "skill": "Java",
+            "evidence": "Developed enterprise backend applications."
+        },
+        {
+            "skill": "Spring Boot",
+            "evidence": "Developed enterprise backend applications."
+        },
+        {
+            "skill": "MySQL",
+            "evidence": "Developed enterprise backend applications."
+        },
+        {
+            "skill": "Hibernate",
+            "evidence": "Developed enterprise backend applications."
+        },
+        {
+            "skill": "Git",
+            "evidence": "Developed enterprise backend applications."
+        },
+        {
+            "skill": "REST API",
+            "evidence": "Developed enterprise backend applications."
+        }
+    ],
+    "years_of_experience": 5,
+    "education": [
+        "B.Tech Information Technology - 2019"
+    ],
+    "strengths": [
+        "Leadership",
+        "communication",
+        "problem solving"
+    ],
+    "gaps": []
+}

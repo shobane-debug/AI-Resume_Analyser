@@ -1,0 +1,22 @@
+CANDIDATE NAME: Arun Kumar
+
+PROFESSIONAL SUMMARY:
+Python Developer with 2 years of experience in software development.
+
+SKILLS:
+Python, Django, SQL, HTML, CSS, JavaScript, REST API.
+
+EXPERIENCE:
+Python Developer at ABC Technologies.
+Duration: 2 years.
+Developed web applications using Django and Python.
+
+EDUCATION:
+BCA - Computer Applications
+ABC College - 2022
+
+STRENGTHS:
+Problem solving, teamwork, communication.
+
+CAREER OBJECTIVE:
+Looking for a challenging software development role.

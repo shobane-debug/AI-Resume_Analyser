@@ -1,0 +1,39 @@
+{
+    "candidate_name": "John Smith",
+    "skills": [
+        {
+            "skill": "Python",
+            "evidence": "Developed backend applications and APIs."
+        },
+        {
+            "skill": "Java",
+            "evidence": "Developed backend applications and APIs."
+        },
+        {
+            "skill": "SQL",
+            "evidence": "Developed backend applications and APIs."
+        },
+        {
+            "skill": "Django",
+            "evidence": "Developed backend applications and APIs."
+        },
+        {
+            "skill": "Git",
+            "evidence": "Developed backend applications and APIs."
+        },
+        {
+            "skill": "REST API",
+            "evidence": "Developed backend applications and APIs."
+        }
+    ],
+    "years_of_experience": 4,
+    "education": [
+        "B.Tech Computer Science - 2020"
+    ],
+    "strengths": [
+        "Leadership",
+        "problem solving",
+        "teamwork"
+    ],
+    "gaps": []
+}

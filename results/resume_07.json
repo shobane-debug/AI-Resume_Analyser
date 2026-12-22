@@ -1,0 +1,37 @@
+{
+    "candidate_name": "Rahul Verma",
+    "skills": [
+        {
+            "skill": "Python",
+            "evidence": "Proficient in Python programming language."
+        },
+        {
+            "skill": "Machine Learning",
+            "evidence": "Familiar with Machine Learning concepts and techniques."
+        },
+        {
+            "skill": "NumPy",
+            "evidence": "Utilized NumPy for efficient numerical computations."
+        },
+        {
+            "skill": "Pandas",
+            "evidence": "Applied Pandas for data manipulation and analysis."
+        },
+        {
+            "skill": "Scikit-learn",
+            "evidence": "Trained models using Scikit-learn library."
+        }
+    ],
+    "years_of_experience": null,
+    "education": [
+        "B.Tech Computer Science",
+        "2025",
+        "ABC Engineering College"
+    ],
+    "strengths": [
+        "Quick learning",
+        "problem solving",
+        "creativity"
+    ],
+    "gaps": []
+}
