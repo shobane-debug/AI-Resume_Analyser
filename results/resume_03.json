@@ -3,27 +3,27 @@
     "skills": [
         {
             "skill": "AWS",
-            "evidence": "Managed cloud infrastructure and deployments."
+            "evidence": "AWS, Azure, Linux, Docker, Kubernetes, Python."
         },
         {
             "skill": "Azure",
-            "evidence": "Managed cloud infrastructure and deployments."
+            "evidence": "AWS, Azure, Linux, Docker, Kubernetes, Python."
         },
         {
             "skill": "Linux",
-            "evidence": "Managed cloud infrastructure and deployments."
+            "evidence": "AWS, Azure, Linux, Docker, Kubernetes, Python."
         },
         {
             "skill": "Docker",
-            "evidence": "Managed cloud infrastructure and deployments."
+            "evidence": "AWS, Azure, Linux, Docker, Kubernetes, Python."
         },
         {
             "skill": "Kubernetes",
-            "evidence": "Managed cloud infrastructure and deployments."
+            "evidence": "AWS, Azure, Linux, Docker, Kubernetes, Python."
         },
         {
             "skill": "Python",
-            "evidence": "Managed cloud infrastructure and deployments."
+            "evidence": "AWS, Azure, Linux, Docker, Kubernetes, Python."
         }
     ],
     "years_of_experience": 3,

@@ -3,27 +3,27 @@
     "skills": [
         {
             "skill": "Python",
-            "evidence": "Created dashboards and analyzed business datasets."
+            "evidence": "Python, Java, SQL, Django, Git, REST API."
         },
         {
             "skill": "SQL",
-            "evidence": "Created dashboards and analyzed business datasets."
+            "evidence": "Python, Java, SQL, Django, Git, REST API."
         },
         {
             "skill": "Power BI",
-            "evidence": "Created dashboards and analyzed business datasets."
+            "evidence": "Power BI, Excel, Tableau, SQL, Python."
         },
         {
             "skill": "Excel",
-            "evidence": "Created dashboards and analyzed business datasets."
+            "evidence": "Power BI, Excel, Tableau, SQL, Python."
         },
         {
             "skill": "Tableau",
-            "evidence": "Created dashboards and analyzed business datasets."
+            "evidence": "Power BI, Excel, Tableau, SQL, Python."
         },
         {
             "skill": "Statistics",
-            "evidence": "Created dashboards and analyzed business datasets."
+            "evidence": "Python, Java, SQL, Django, Git, REST API."
         }
     ],
     "years_of_experience": 3,

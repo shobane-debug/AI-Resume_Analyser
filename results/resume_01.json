@@ -3,27 +3,27 @@
     "skills": [
         {
             "skill": "Python",
-            "evidence": "Developed backend applications and APIs."
+            "evidence": "Python, Java, SQL, Django, Git, REST API."
         },
         {
             "skill": "Java",
-            "evidence": "Developed backend applications and APIs."
+            "evidence": "Python, Java, SQL, Django, Git, REST API."
         },
         {
             "skill": "SQL",
-            "evidence": "Developed backend applications and APIs."
+            "evidence": "Python, Java, SQL, Django, Git, REST API."
         },
         {
             "skill": "Django",
-            "evidence": "Developed backend applications and APIs."
+            "evidence": "Python, Java, SQL, Django, Git, REST API."
         },
         {
             "skill": "Git",
-            "evidence": "Developed backend applications and APIs."
+            "evidence": "Python, Java, SQL, Django, Git, REST API."
         },
         {
             "skill": "REST API",
-            "evidence": "Developed backend applications and APIs."
+            "evidence": "Python, Java, SQL, Django, Git, REST API."
         }
     ],
     "years_of_experience": 4,

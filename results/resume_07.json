@@ -3,30 +3,28 @@
     "skills": [
         {
             "skill": "Python",
-            "evidence": "Proficient in Python programming language."
+            "evidence": "Python, Machine Learning, NumPy, Pandas, Scikit-learn."
         },
         {
             "skill": "Machine Learning",
-            "evidence": "Familiar with Machine Learning concepts and techniques."
+            "evidence": "Python, Machine Learning, NumPy, Pandas, Scikit-learn."
         },
         {
             "skill": "NumPy",
-            "evidence": "Utilized NumPy for efficient numerical computations."
+            "evidence": "Python, Machine Learning, NumPy, Pandas, Scikit-learn."
         },
         {
             "skill": "Pandas",
-            "evidence": "Applied Pandas for data manipulation and analysis."
+            "evidence": "Python, Machine Learning, NumPy, Pandas, Scikit-learn."
         },
         {
             "skill": "Scikit-learn",
-            "evidence": "Trained models using Scikit-learn library."
+            "evidence": "Python, Machine Learning, NumPy, Pandas, Scikit-learn."
         }
     ],
     "years_of_experience": null,
     "education": [
-        "B.Tech Computer Science",
-        "2025",
-        "ABC Engineering College"
+        "B.Tech Computer Science - 2025 ABC Engineering College"
     ],
     "strengths": [
         "Quick learning",

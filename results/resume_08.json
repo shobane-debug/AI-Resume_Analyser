@@ -3,32 +3,34 @@
     "skills": [
         {
             "skill": "HTML",
-            "evidence": "Developed responsive web pages and user interfaces."
+            "evidence": "HTML, CSS, JavaScript, React, Git, Bootstrap."
         },
         {
             "skill": "CSS",
-            "evidence": "Developed responsive web pages and user interfaces."
+            "evidence": "HTML, CSS, JavaScript, React, Git, Bootstrap."
         },
         {
             "skill": "JavaScript",
-            "evidence": "Developed responsive web pages and user interfaces."
+            "evidence": "HTML, CSS, JavaScript, React, Git, Bootstrap."
         },
         {
             "skill": "React",
-            "evidence": "Developed responsive web pages and user interfaces."
+            "evidence": "HTML, CSS, JavaScript, React, Git, Bootstrap."
         },
         {
             "skill": "Git",
-            "evidence": "Developed responsive web pages and user interfaces."
+            "evidence": "HTML, CSS, JavaScript, React, Git, Bootstrap."
         },
         {
             "skill": "Bootstrap",
-            "evidence": "Developed responsive web pages and user interfaces."
+            "evidence": "HTML, CSS, JavaScript, React, Git, Bootstrap."
         }
     ],
     "years_of_experience": 1,
     "education": [
-        "B.Sc Computer Science - 2023 ABC University."
+        "B.Sc Computer Science",
+        "2023",
+        "ABC University"
     ],
     "strengths": [
         "Creativity",

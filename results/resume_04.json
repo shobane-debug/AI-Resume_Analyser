@@ -3,32 +3,33 @@
     "skills": [
         {
             "skill": "Java",
-            "evidence": "Developed enterprise backend applications."
+            "evidence": "Java, Spring Boot, MySQL, Hibernate, Git, REST API."
         },
         {
             "skill": "Spring Boot",
-            "evidence": "Developed enterprise backend applications."
+            "evidence": "Java, Spring Boot, MySQL, Hibernate, Git, REST API."
         },
         {
             "skill": "MySQL",
-            "evidence": "Developed enterprise backend applications."
+            "evidence": "Java, Spring Boot, MySQL, Hibernate, Git, REST API."
         },
         {
             "skill": "Hibernate",
-            "evidence": "Developed enterprise backend applications."
+            "evidence": "Java, Spring Boot, MySQL, Hibernate, Git, REST API."
         },
         {
             "skill": "Git",
-            "evidence": "Developed enterprise backend applications."
+            "evidence": "Java, Spring Boot, MySQL, Hibernate, Git, REST API."
         },
         {
             "skill": "REST API",
-            "evidence": "Developed enterprise backend applications."
+            "evidence": "Java, Spring Boot, MySQL, Hibernate, Git, REST API."
         }
     ],
     "years_of_experience": 5,
     "education": [
-        "B.Tech Information Technology - 2019"
+        "B.Tech Information Technology",
+        "2019"
     ],
     "strengths": [
         "Leadership",

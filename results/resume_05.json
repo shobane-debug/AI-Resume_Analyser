@@ -3,38 +3,37 @@
     "skills": [
         {
             "skill": "Python",
-            "evidence": "Developed web applications using Django and Python."
+            "evidence": "Python, Java, SQL, Django, Git, REST API."
         },
         {
             "skill": "Django",
-            "evidence": "Developed web applications using Django and Python."
+            "evidence": "Python, Java, SQL, Django, Git, REST API."
         },
         {
             "skill": "SQL",
-            "evidence": "Developed web applications using Django and Python."
+            "evidence": "Python, Java, SQL, Django, Git, REST API."
         },
         {
             "skill": "HTML",
-            "evidence": "Developed web applications using Django and Python."
+            "evidence": "Python, Java, SQL, Django, Git, REST API."
         },
         {
             "skill": "CSS",
-            "evidence": "Developed web applications using Django and Python."
+            "evidence": "Python, Java, SQL, Django, Git, REST API."
         },
         {
             "skill": "JavaScript",
-            "evidence": "Developed web applications using Django and Python."
+            "evidence": "Python, Java, SQL, Django, Git, REST API."
         },
         {
             "skill": "REST API",
-            "evidence": "Developed web applications using Django and Python."
+            "evidence": "Python, Java, SQL, Django, Git, REST API."
         }
     ],
     "years_of_experience": 2,
     "education": [
         "BCA - Computer Applications",
-        "ABC College",
-        "2022"
+        "ABC College - 2022"
     ],
     "strengths": [
         "Problem solving",

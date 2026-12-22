@@ -3,34 +3,34 @@
     "skills": [
         {
             "skill": "Python",
-            "evidence": "Not specified"
+            "evidence": "Python, Machine Learning, Pandas, NumPy, Scikit-learn, SQL, TensorFlow."
         },
         {
             "skill": "Machine Learning",
-            "evidence": "Not specified"
+            "evidence": "Python, Machine Learning, Pandas, NumPy, Scikit-learn, SQL, TensorFlow."
         },
         {
             "skill": "Pandas",
-            "evidence": "Not specified"
+            "evidence": "Python, Machine Learning, Pandas, NumPy, Scikit-learn, SQL, TensorFlow."
         },
         {
             "skill": "NumPy",
-            "evidence": "Not specified"
+            "evidence": "Python, Machine Learning, Pandas, NumPy, Scikit-learn, SQL, TensorFlow."
         },
         {
             "skill": "Scikit-learn",
-            "evidence": "Not specified"
+            "evidence": "Python, Machine Learning, Pandas, NumPy, Scikit-learn, SQL, TensorFlow."
         },
         {
             "skill": "SQL",
-            "evidence": "Not specified"
+            "evidence": "Python, Machine Learning, Pandas, NumPy, Scikit-learn, SQL, TensorFlow."
         },
         {
             "skill": "TensorFlow",
-            "evidence": "Not specified"
+            "evidence": "Python, Machine Learning, Pandas, NumPy, Scikit-learn, SQL, TensorFlow."
         }
     ],
-    "years_of_experience": null,
+    "years_of_experience": 2,
     "education": [
         "M.Sc Data Science - 2022"
     ],

@@ -11,7 +11,7 @@ API_URL = "http://localhost:11434/api/chat"
 BASE_DIR = Path(__file__).parent
 RESUME_DIR = BASE_DIR / "resumes"
 RESULT_DIR = BASE_DIR / "results"
-PROMPT_FILE = BASE_DIR / "prompts" / "extraction_v1.txt"
+PROMPT_FILE = BASE_DIR / "prompts" / "extraction_v2.txt"
 SCHEMA_FILE = BASE_DIR / "schema.json"
 
 RESULT_DIR.mkdir(exist_ok=True)
