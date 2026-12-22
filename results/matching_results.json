@@ -1,0 +1,403 @@
+[
+    {
+        "candidate":"resume_02",
+        "job":"Data Analyst",
+        "llm_score_run1":80,
+        "llm_score_run2":80,
+        "consistent":true,
+        "matched_skills":[
+            "Python",
+            "Pandas",
+            "SQL",
+            "Statistics",
+            "Data Visualization"
+        ],
+        "missing_skills":[
+            "Excel",
+            "Power BI",
+            "Tableau"
+        ],
+        "reasoning":"The candidate has relevant skills in Python, Pandas, and SQL, which are essential for a Data Analyst role. However, the candidate is missing skills in Excel, Power BI, and Tableau, which are also required for the position. The candidate has 2 years of experience and a Master's degree in Data Science, which is a plus. The candidate's analytical thinking, research, and communication strengths are also valuable assets for a Data Analyst role.",
+        "keyword_score":37.5,
+        "total_prompt_tokens":890,
+        "total_completion_tokens":280,
+        "average_llm_score":80.0,
+        "rank":1.0
+    },
+    {
+        "candidate":"resume_06",
+        "job":"Data Analyst",
+        "llm_score_run1":80,
+        "llm_score_run2":80,
+        "consistent":true,
+        "matched_skills":[
+            "Python",
+            "SQL",
+            "Power BI",
+            "Tableau",
+            "Statistics"
+        ],
+        "missing_skills":[
+            "Excel",
+            "Pandas",
+            "Data Visualization"
+        ],
+        "reasoning":"Priya has relevant skills in Python, SQL, Power BI, Tableau, and Statistics. However, she lacks experience with Excel, Pandas, and Data Visualization, which are required skills for the Data Analyst position. Her education in Mathematics also does not directly relate to the job requirements. Overall, Priya has a strong foundation in relevant skills, but needs to improve her skills in some areas to be a competitive candidate.",
+        "keyword_score":75.0,
+        "total_prompt_tokens":732,
+        "total_completion_tokens":263,
+        "average_llm_score":80.0,
+        "rank":1.0
+    },
+    {
+        "candidate":"resume_01",
+        "job":"Data Analyst",
+        "llm_score_run1":60,
+        "llm_score_run2":60,
+        "consistent":true,
+        "matched_skills":[
+            "Python",
+            "SQL",
+            "Data Visualization"
+        ],
+        "missing_skills":[
+            "Excel",
+            "Power BI",
+            "Tableau",
+            "Statistics",
+            "Pandas"
+        ],
+        "reasoning":"The candidate has relevant skills in Python and SQL, which are essential for a Data Analyst role. However, they lack skills in Excel, Power BI, Tableau, Statistics, and Pandas, which are also required for the position. The candidate's experience and education do not directly align with the job requirements, but their leadership, problem-solving, and teamwork strengths are valuable assets.",
+        "keyword_score":25.0,
+        "total_prompt_tokens":732,
+        "total_completion_tokens":250,
+        "average_llm_score":60.0,
+        "rank":3.0
+    },
+    {
+        "candidate":"resume_03",
+        "job":"Data Analyst",
+        "llm_score_run1":60,
+        "llm_score_run2":60,
+        "consistent":true,
+        "matched_skills":[
+            "Python",
+            "Linux"
+        ],
+        "missing_skills":[
+            "SQL",
+            "Excel",
+            "Power BI",
+            "Tableau",
+            "Statistics",
+            "Pandas",
+            "Data Visualization"
+        ],
+        "reasoning":"The candidate has relevant skills in Python and Linux, but lacks skills in SQL, Excel, and data visualization tools. The candidate has 3 years of experience, but the job description does not specify the type of experience required. The candidate's education is in Information Technology, but it is not clear if it includes data analysis courses.",
+        "keyword_score":12.5,
+        "total_prompt_tokens":724,
+        "total_completion_tokens":242,
+        "average_llm_score":60.0,
+        "rank":3.0
+    },
+    {
+        "candidate":"resume_05",
+        "job":"Data Analyst",
+        "llm_score_run1":60,
+        "llm_score_run2":60,
+        "consistent":true,
+        "matched_skills":[
+            "Python",
+            "SQL",
+            "Data Visualization"
+        ],
+        "missing_skills":[
+            "Excel",
+            "Power BI",
+            "Tableau",
+            "Statistics",
+            "Pandas"
+        ],
+        "reasoning":"Arun Kumar has relevant skills in Python and SQL, which are required for the Data Analyst position. However, the candidate is missing skills in Excel, Power BI, Tableau, Statistics, and Pandas, which are also essential for the role. The candidate has 2 years of experience and a relevant education in Computer Applications, but the skills in Data Visualization are not explicitly mentioned.",
+        "keyword_score":25.0,
+        "total_prompt_tokens":790,
+        "total_completion_tokens":252,
+        "average_llm_score":60.0,
+        "rank":3.0
+    },
+    {
+        "candidate":"resume_07",
+        "job":"Data Analyst",
+        "llm_score_run1":60,
+        "llm_score_run2":60,
+        "consistent":true,
+        "matched_skills":[
+            "Python",
+            "Pandas",
+            "Data Visualization"
+        ],
+        "missing_skills":[
+            "SQL",
+            "Excel",
+            "Power BI",
+            "Tableau",
+            "Statistics"
+        ],
+        "reasoning":"Rahul Verma has relevant skills in Python, Pandas, and Data Visualization, which are mentioned in the job description. However, he lacks skills in SQL, Excel, Power BI, Tableau, and Statistics, which are also required for the Data Analyst position.",
+        "keyword_score":25.0,
+        "total_prompt_tokens":732,
+        "total_completion_tokens":218,
+        "average_llm_score":60.0,
+        "rank":3.0
+    },
+    {
+        "candidate":"resume_04",
+        "job":"Data Analyst",
+        "llm_score_run1":0,
+        "llm_score_run2":0,
+        "consistent":true,
+        "matched_skills":[
+
+        ],
+        "missing_skills":[
+            "Python",
+            "SQL",
+            "Excel",
+            "Power BI",
+            "Tableau",
+            "Statistics",
+            "Pandas",
+            "Data Visualization"
+        ],
+        "reasoning":"The candidate does not have relevant skills for the Data Analyst position. The required skills include Python, SQL, Excel, Power BI, Tableau, Statistics, Pandas, and Data Visualization, but the candidate's skills are related to Java, Spring Boot, MySQL, Hibernate, Git, and REST API.",
+        "keyword_score":12.5,
+        "total_prompt_tokens":744,
+        "total_completion_tokens":222,
+        "average_llm_score":0.0,
+        "rank":7.0
+    },
+    {
+        "candidate":"resume_08",
+        "job":"Data Analyst",
+        "llm_score_run1":0,
+        "llm_score_run2":0,
+        "consistent":true,
+        "matched_skills":[
+
+        ],
+        "missing_skills":[
+            "Python",
+            "SQL",
+            "Excel",
+            "Power BI",
+            "Tableau",
+            "Statistics",
+            "Pandas",
+            "Data Visualization"
+        ],
+        "reasoning":"The candidate does not have relevant skills for the Data Analyst position. The required skills include Python, SQL, Excel, Power BI, Tableau, Statistics, Pandas, and Data Visualization, but the candidate's skills are related to web development (HTML, CSS, JavaScript, React, Git, Bootstrap).",
+        "keyword_score":0.0,
+        "total_prompt_tokens":728,
+        "total_completion_tokens":222,
+        "average_llm_score":0.0,
+        "rank":7.0
+    },
+    {
+        "candidate":"resume_01",
+        "job":"Python Developer",
+        "llm_score_run1":80,
+        "llm_score_run2":80,
+        "consistent":true,
+        "matched_skills":[
+            "Python",
+            "Django",
+            "SQL",
+            "Git",
+            "REST API"
+        ],
+        "missing_skills":[
+            "Flask",
+            "FastAPI"
+        ],
+        "reasoning":"The candidate has relevant skills such as Python, Django, SQL, Git, and REST API, which match the required skills. However, they are missing Flask and FastAPI, which are also required skills. The candidate has 4 years of experience, which is a plus, but the job description does not specify the exact skills required for the experience. The candidate has a degree in Computer Science, which is relevant to the job description.",
+        "keyword_score":71.43,
+        "total_prompt_tokens":730,
+        "total_completion_tokens":266,
+        "average_llm_score":80.0,
+        "rank":1.0
+    },
+    {
+        "candidate":"resume_02",
+        "job":"Python Developer",
+        "llm_score_run1":80,
+        "llm_score_run2":80,
+        "consistent":true,
+        "matched_skills":[
+            "Python",
+            "SQL"
+        ],
+        "missing_skills":[
+            "Django",
+            "Flask",
+            "REST API",
+            "Git",
+            "FastAPI"
+        ],
+        "reasoning":"The candidate has relevant skills in Python and SQL, which are mentioned in the job description. However, the candidate is missing skills in Django, Flask, REST API, Git, and FastAPI, which are also required for the job. The candidate has 2 years of experience in Python and Machine Learning, but it is not explicitly mentioned that they have experience with Django, Flask, or REST API. The candidate has a Master's degree in Data Science, which is not directly related to the job description. The candidate's strengths in analytical thinking, research, and communication are not directly relevant to the job description.",
+        "keyword_score":28.57,
+        "total_prompt_tokens":888,
+        "total_completion_tokens":304,
+        "average_llm_score":80.0,
+        "rank":1.0
+    },
+    {
+        "candidate":"resume_03",
+        "job":"Python Developer",
+        "llm_score_run1":80,
+        "llm_score_run2":80,
+        "consistent":true,
+        "matched_skills":[
+            "Python",
+            "Git",
+            "problem solving"
+        ],
+        "missing_skills":[
+            "Django",
+            "Flask",
+            "SQL",
+            "REST API",
+            "FastAPI"
+        ],
+        "reasoning":"The candidate has relevant skills in Python, Git, and problem-solving. However, the job description requires additional skills such as Django, Flask, SQL, REST API, and FastAPI, which are not mentioned in the candidate's resume. The candidate has 3 years of experience, which is a plus, but the job description does not explicitly mention experience as a requirement. The candidate's education is in Information Technology, which is relevant to the job description.",
+        "keyword_score":14.29,
+        "total_prompt_tokens":722,
+        "total_completion_tokens":295,
+        "average_llm_score":80.0,
+        "rank":1.0
+    },
+    {
+        "candidate":"resume_05",
+        "job":"Python Developer",
+        "llm_score_run1":80,
+        "llm_score_run2":80,
+        "consistent":true,
+        "matched_skills":[
+            "Python",
+            "Django",
+            "SQL",
+            "REST API",
+            "Git"
+        ],
+        "missing_skills":[
+            "Flask",
+            "FastAPI"
+        ],
+        "reasoning":"The candidate has relevant skills such as Python, Django, SQL, and REST API, which match the required skills. However, they are missing Flask and FastAPI, which are also required skills. The candidate has 2 years of experience, which is relevant to the job description. The candidate's education is also relevant, but it is not directly related to the job description.",
+        "keyword_score":57.14,
+        "total_prompt_tokens":788,
+        "total_completion_tokens":242,
+        "average_llm_score":80.0,
+        "rank":1.0
+    },
+    {
+        "candidate":"resume_06",
+        "job":"Python Developer",
+        "llm_score_run1":80,
+        "llm_score_run2":80,
+        "consistent":true,
+        "matched_skills":[
+            "Python",
+            "SQL",
+            "Git",
+            "REST API",
+            "Django"
+        ],
+        "missing_skills":[
+            "Flask",
+            "FastAPI"
+        ],
+        "reasoning":"Priya has relevant skills in Python, SQL, Git, and REST API, which are all required for the job. However, she is missing Flask and FastAPI, which are also required. This is a moderate mismatch, as Priya has some of the required skills but not all of them.",
+        "keyword_score":28.57,
+        "total_prompt_tokens":730,
+        "total_completion_tokens":218,
+        "average_llm_score":80.0,
+        "rank":1.0
+    },
+    {
+        "candidate":"resume_04",
+        "job":"Python Developer",
+        "llm_score_run1":60,
+        "llm_score_run2":60,
+        "consistent":true,
+        "matched_skills":[
+            "Python",
+            "Git",
+            "problem solving"
+        ],
+        "missing_skills":[
+            "Django",
+            "Flask",
+            "SQL",
+            "FastAPI"
+        ],
+        "reasoning":"Divya Patel has relevant skills in Python, Git, and problem solving, but lacks experience with Django, Flask, SQL, and FastAPI, which are required for the job. Her 5 years of experience in Java and Spring Boot are not directly applicable to the Python Developer role.",
+        "keyword_score":42.86,
+        "total_prompt_tokens":742,
+        "total_completion_tokens":218,
+        "average_llm_score":60.0,
+        "rank":6.0
+    },
+    {
+        "candidate":"resume_07",
+        "job":"Python Developer",
+        "llm_score_run1":60,
+        "llm_score_run2":60,
+        "consistent":true,
+        "matched_skills":[
+            "Python",
+            "NumPy",
+            "Pandas",
+            "Scikit-learn",
+            "problem solving"
+        ],
+        "missing_skills":[
+            "Django",
+            "Flask",
+            "SQL",
+            "REST API",
+            "Git",
+            "FastAPI"
+        ],
+        "reasoning":"Rahul has relevant skills in Python, NumPy, Pandas, and Scikit-learn. However, he lacks experience in Django, Flask, SQL, and REST API, which are required for the job. He also lacks experience in Git and FastAPI. His problem-solving skills are a plus, but not enough to compensate for the missing skills.",
+        "keyword_score":14.29,
+        "total_prompt_tokens":730,
+        "total_completion_tokens":272,
+        "average_llm_score":60.0,
+        "rank":6.0
+    },
+    {
+        "candidate":"resume_08",
+        "job":"Python Developer",
+        "llm_score_run1":60,
+        "llm_score_run2":60,
+        "consistent":true,
+        "matched_skills":[
+            "Python",
+            "Git",
+            "SQL",
+            "problem solving"
+        ],
+        "missing_skills":[
+            "Django",
+            "Flask",
+            "REST API",
+            "FastAPI"
+        ],
+        "reasoning":"Sneha has relevant skills in Python, Git, and SQL, but lacks experience with Django, Flask, and FastAPI. The candidate's problem-solving skills are mentioned, but not in the context of the job description. The candidate's education in Computer Science is relevant, but not directly related to the job requirements.",
+        "keyword_score":14.29,
+        "total_prompt_tokens":726,
+        "total_completion_tokens":216,
+        "average_llm_score":60.0,
+        "rank":6.0
+    }
+]

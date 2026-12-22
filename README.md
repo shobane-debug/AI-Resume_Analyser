@@ -113,3 +113,9 @@ Note: Meena Devi's evidence was manually corrected after the initial LLM extract
 
 ## Conclusion
 This project demonstrates resume text extraction, token counting, prompt engineering, structured JSON generation, local LLM integration, and evidence validation.
+### Fairness Risks in Automated Resume Scoring
+
+1. AI resume scoring may introduce bias based on gender, age, education, or background.
+2. Candidates with non-traditional career paths may receive unfairly low scores.
+3. Automated systems may misunderstand skills, experience, or differently formatted resumes.
+4. Human recruiters should review AI scores, verify qualifications, and make the final hiring decision.
